@@ -119,6 +119,3 @@ class MainActivity : AppCompatActivity() {
         super.onDestroy()
     }
 }
-
-// todo:
-// acertar as strings da segunda activity
