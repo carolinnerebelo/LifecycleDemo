@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Lifecycle</string>
+
+    <string name="bullets_list">
+        \u2022 Minimize o app (onPause, onStop)\n
+        \u2022 Volte ao app (onRestart, onStart, onResume)\n
+        \u2022 Gire o dispositivo (onDestroy, onCreate)\n
+        \u2022 Saia do app (onPause, onStop, onDestroy)
+    </string>
+
+</resources>
